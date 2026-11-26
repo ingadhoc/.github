@@ -5,7 +5,8 @@ If you find a security problem in an ADHOC repository, please do not open a publ
 Report it privately, in one of these ways:
 
 - **On GitHub:** open the repository, go to the **Security** tab and click
-  **Report a vulnerability**. Only you and our security team can see the report.
+  **Report a vulnerability**. The report stays private: only you and
+  the people at ADHOC who manage security on GitHub can see it.
 - **By email:** write to [security@adhoc.inc](mailto:security@adhoc.inc), in English or
   Spanish. You can encrypt it with our
   [PGP key](https://static.adhoc.inc/security/pgp-key.asc).
